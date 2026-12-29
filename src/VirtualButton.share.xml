@@ -562,7 +562,7 @@
             </ComObjectRefs>
           </Static>
           <Dynamic>
-            <Channel Id="%AID%_CH-%PREFIX%" Number="%PREFIX%" Name="Main" Text="Virtuelle Taster" HelpContext="BTN-Dokumentation" Icon="button-pointer">
+            <Channel Id="%AID%_CH-%PREFIX%" Number="%PREFIX%" Name="Main" Text="Virtuelle Taster" HelpContext="BTN-Dokumentation" Icon="button-pointer" op:hardwareDefault="true">
               <ParameterBlock Id="%AID%_PB-nnn" Name="Basic" Text="Allgemein" Icon="cog-outline" HelpContext="BTN-Dokumentation">
                 <!-- Hidden -->
                 <ParameterRefRef RefId="%AID%_P-%TT%00002_R-%TT%0000201" />
